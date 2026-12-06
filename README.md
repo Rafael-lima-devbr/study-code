@@ -65,16 +65,22 @@ garfield.cpp
 
 ### UFBA GruPro — Advanced A
 
-This section contains competitive-programming exercises from the Advanced A group, with practice in binary search, prefix sums, sliding windows, two pointers, sorting and feasibility checks.
+This section contains competitive-programming solutions covering binary search, two pointers, sliding windows, prefix sums, backtracking, bitmasking, meet-in-the-middle and greedy optimization.
 
-Current files include:
-
-- `legendary_sake.cpp` — sorting and `upper_bound` to answer price-limit queries;
-- `power_rangers.cpp` — sorting, feasibility checking and binary search on the answer;
-- `Crimson Corruption.cpp` — feasibility checking and binary search on the answer;
-- `Random Punch Out.cpp` — sliding window for the maximum valid contiguous segment;
-- `brothers.cpp` — prefix sums with alternating signs and hash-map lookup;
-- `Container With Most Water.cpp` — two pointers for maximum container area.
+| Solution | Main concepts |
+|---|---|
+| [Legendary Sake](cpp/exercises/UFBA_GruPro_Advanced_A/legendary_sake.cpp) | Sorting, binary search with `upper_bound` |
+| [Power Rangers](cpp/exercises/UFBA_GruPro_Advanced_A/power_rangers.cpp) | Sorting, feasibility checks, binary search on the answer |
+| [Crimson Corruption](cpp/exercises/UFBA_GruPro_Advanced_A/Crimson%20Corruption.cpp) | Feasibility checks, binary search on the answer |
+| [Random Punch Out](cpp/exercises/UFBA_GruPro_Advanced_A/Random%20Punch%20Out.cpp) | Sliding window, maximum contiguous segment under a limit |
+| [Brothers](cpp/exercises/UFBA_GruPro_Advanced_A/brothers.cpp) | Alternating prefix sums, hash-map lookup |
+| [Container With Most Water](cpp/exercises/UFBA_GruPro_Advanced_A/Container%20With%20Most%20Water.cpp) | Two pointers, maximum container area |
+| [Rubisley and His New Car](cpp/exercises/UFBA_GruPro_Advanced_A/rubisley_and_his_new_car.cpp) | Recursive backtracking, early termination, modular arithmetic |
+| [LOUD's Final Playbook](cpp/exercises/UFBA_GruPro_Advanced_A/louds_final_playbook.cpp) | Backtracking, bitmasking, pruning, constrained maximization |
+| [Brazil's World Cup Luggage](cpp/exercises/UFBA_GruPro_Advanced_A/brazils_world_cup_luggage.cpp) | Meet-in-the-middle, subset sums, backtracking, binary search |
+| [Help the Phantom Thieves!](cpp/exercises/UFBA_GruPro_Advanced_A/help_the_phantom_thieves.cpp) | Greedy interval scheduling, sorting by finishing time |
+| [The Hare's Revenge](cpp/exercises/UFBA_GruPro_Advanced_A/the_hares_revenge.cpp) | Fractional knapsack, greedy value-to-time ratio |
+| [Paradis' Reinforcement](cpp/exercises/UFBA_GruPro_Advanced_A/paradis_reinforcement.cpp) | Greedy strategy, sorting, incremental budget allocation |
 
 ### UFBA GruPro — Intermediary
 
